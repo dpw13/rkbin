@@ -32,7 +32,7 @@ jobs:
           ${{ gitea.workspace }}/bin/repo sync -j16 --verbose --force-sync --no-clone-bundle
       - name: Initialize repo
         run: |
-          ${{ gitea.workspace }}/bin/repo init -u https://github.com/LineageOS/android.git --reference /mirror -b lineage-22.2 -g default,-darwin,-muppets --git-lfs
+          ${{ gitea.workspace }}/bin/repo init -u https://github.com/LineageOS/android.git --reference /mirror -b lineage-22.2 --partial-clone --clone-filter=blob:limit=10M -g default,-darwin,-muppets --git-lfs
       - name: Check out repository code
         uses: actions/checkout@v5
         with:

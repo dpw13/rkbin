@@ -15,10 +15,12 @@
           fetch="https://gitlab.com/hardkernel/" />
 
   <remote name="github_dpw13"
-          fetch="git@github.com:dpw13/" />
+          fetch="https://github.com/dpw13/"
+          push="git@github.com:dpw13/" />
 
   <remote name="wmw"
-          fetch="ssh://git@truenas.localdomain:30009/dwagner/" />
+          fetch="https://git.smokeybear.duckdns.org/dwagner/"
+          push="ssh://git@truenas.localdomain:30009/dwagner/" />
 
   <!--
   The goal of this manifest is to only add Rockchip software to the unmodified LineageOS
