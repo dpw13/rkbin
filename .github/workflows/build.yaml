@@ -1,0 +1,39 @@
+name: Build odroidm2_car
+on: [push]
+
+jobs:
+  lineage-build:
+    runs-on: ubuntu-latest
+    container:
+      image: mingc/android-build-box:latest
+      env:
+        BRANCH_NAME: lineage-22.2
+        DEVICE_LIST: odroidm2_car
+        WITH_GMS: false
+        USE_CCACHE: 1
+        CCACHE_SIZE: 50G
+        INCLUDE_PROPRIETARY: false
+      volumes:
+        - /opt/build/mirror:/mirror
+    steps:
+      - name: Install repo tool
+        run: |
+          mkdir ${{ gitea.workspace }}/bin
+          curl -o ${{ gitea.workspace }}/bin/repo https://storage.googleapis.com/git-repo-downloads/repo
+          chmod +x ${{ gitea.workspace }}/bin/repo
+      - name: Sync mirror
+        working-directory: /mirror
+        run: |
+          ${{ gitea.workspace }}/bin/repo init -u https://github.com/LineageOS/android.git --mirror --no-clone-bundle -p linux --git-lfs
+          ${{ gitea.workspace }}/bin/repo sync -j16 --force-sync --no-clone-bundle
+      - name: Initialize repo
+        run: |
+          ${{ gitea.workspace }}/bin/repo init -u https://github.com/LineageOS/android.git --reference /mirror -b lineage-22.2 -g default,-darwin,-muppets --git-lfs
+      - name: Check out repository code
+        uses: actions/checkout@v5
+        with:
+          path: .repo/local_manifests
+      - name: Sync repo
+        run: |
+          ${{ gitea.workspace }}/bin/repo sync -j16 --force-sync --no-clone-bundle
+          ${{ gitea.workspace }}/bin/repo forall -v -c git lfs pull
