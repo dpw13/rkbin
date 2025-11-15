@@ -24,7 +24,6 @@ jobs:
       - name: Sync mirror
         working-directory: /mirror
         run: |
-          ${{ gitea.workspace }}/bin/repo init -u https://github.com/LineageOS/android.git --mirror --no-clone-bundle -p linux --git-lfs
           ${{ gitea.workspace }}/bin/repo sync -j16 --force-sync --no-clone-bundle
       - name: Initialize repo
         run: |
