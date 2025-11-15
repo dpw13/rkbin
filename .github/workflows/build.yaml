@@ -17,11 +17,12 @@ jobs:
         - /opt/build/mirror:/mirror
     steps:
       - name: Set git credentials
-        uses: oleksiyrudenko/gha-git-credentials@v2-latest
-        with:
-          global: true
-          actor: ${{ secrets.GIT_API_USERNAME }}
-          token: ${{ secrets.GIT_API_KEY }}
+        run: |
+          git config --global credential.helper store
+          echo "https://$GIT_API_USERNAME:$GIT_API_KEY@git.smokeybear.duckdns.org" >> ~/.git-credentials
+        env:
+          GIT_API_USERNAME: ${{ secrets.GIT_API_USERNAME }}
+          GIT_API_KEY: ${{ secrets.GIT_API_KEY }}
       - name: Install SSH keys
         run: |
           mkdir -p ~/.ssh
@@ -38,19 +39,24 @@ jobs:
           ${{ gitea.workspace }}/bin/repo sync -j16 --verbose --force-sync --no-clone-bundle
       - name: Initialize repo
         run: |
+          mkdir ${{ gitea.workspace }}/build
+          cd ${{ gitea.workspace }}/build
           ${{ gitea.workspace }}/bin/repo init -u https://github.com/LineageOS/android.git --reference /mirror -b lineage-22.2 --partial-clone --clone-filter=blob:limit=10M -g default,-darwin,-muppets --git-lfs
       - name: Check out repository code
         uses: actions/checkout@v5
         with:
-          path: .repo/local_manifests
+          path: ${{ gitea.workspace }}/build/.repo/local_manifests
       - name: Sync repo
+        working-directory: ${{ gitea.workspace }}/build
         run: |
           ${{ gitea.workspace }}/bin/repo sync --verbose -j16 --force-sync --no-clone-bundle
           ${{ gitea.workspace }}/bin/repo forall -v -c git lfs pull
       - name: Setup project
+        working-directory: ${{ gitea.workspace }}/build
         run: |
           . ./build/envsetup.sh
           brunch lineage_odroidm2_car-trunk_staging-userdebug
       - name: Build
+        working-directory: ${{ gitea.workspace }}/build
         run: |
           mka bacon
