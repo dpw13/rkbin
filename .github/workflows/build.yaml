@@ -16,16 +16,22 @@ jobs:
       volumes:
         - /opt/build/mirror:/mirror
     steps:
-      - name: Install repo tool
-        run: |
-          mkdir ${{ gitea.workspace }}/bin
-          curl -o ${{ gitea.workspace }}/bin/repo https://storage.googleapis.com/git-repo-downloads/repo
-          chmod +x ${{ gitea.workspace }}/bin/repo
+      - name: Set git credentials
+        uses: oleksiyrudenko/gha-git-credentials@v2-latest
+        with:
+          global: true
+          actor: ${{ secrets.GIT_API_USERNAME }}
+          token: ${{ secrets.GIT_API_KEY }}
       - name: Install SSH keys
         run: |
           mkdir -p ~/.ssh
           ssh-keyscan truenas.localdomain >> ~/.ssh/known_hosts
           ssh-keyscan github.com >> ~/.ssh/known_hosts
+      - name: Install repo tool
+        run: |
+          mkdir ${{ gitea.workspace }}/bin
+          curl -o ${{ gitea.workspace }}/bin/repo https://storage.googleapis.com/git-repo-downloads/repo
+          chmod +x ${{ gitea.workspace }}/bin/repo
       - name: Sync mirror
         working-directory: /mirror
         run: |
@@ -41,3 +47,10 @@ jobs:
         run: |
           ${{ gitea.workspace }}/bin/repo sync --verbose -j16 --force-sync --no-clone-bundle
           ${{ gitea.workspace }}/bin/repo forall -v -c git lfs pull
+      - name: Setup project
+        run: |
+          . ./build/envsetup.sh
+          brunch lineage_odroidm2_car-trunk_staging-userdebug
+      - name: Build
+        run: |
+          mka bacon
