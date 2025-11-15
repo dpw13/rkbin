@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <!-- See https://github.com/hardkernel/android/blob/rk35_13.0.0_master/remote.xml -->
+  <remote name="hardkernel"
+          fetch="https://github.com/hardkernel/" />
+
+  <remote name="odroid"
+          revision="refs/heads/rk35_13.0.0_master"
+          fetch="https://github.com/codewalkerster/" />
+
+  <remote name="rk"
+          fetch="https://github.com/codewalkerster/" />
+
+  <remote name="gitlab"
+          fetch="https://gitlab.com/hardkernel/" />
+
+  <remote name="github_dpw13"
+          fetch="git@github.com:dpw13/" />
+
+  <remote name="wmw"
+          fetch="ssh://git@truenas.localdomain:30009/dwagner/" />
+
+  <!--
+  The goal of this manifest is to only add Rockchip software to the unmodified LineageOS
+  repos and build system. The RK Android SDK replaces envsetup.sh along with multiple
+  build-related files. Only absolutely necessary build changes will be re-introduced
+  in an upstream-able way.
+  -->
+
+  <include name="local_manifests/include/odroid_repository.xml" />
+  <include name="local_manifests/include/rk_modules_repository.xml" />
+  <!--
+  <include name="local_manifests/include/rk_aosp_repository.xml" />
+  -->
+
+  <!-- Device tree -->
+  <!-- <project
+    name="<GIT_USERNAME>/android_device_rockchip_<DEVICE_CODENAME>"
+    path="device/rockchip/<DEVICE_CODENAME>"
+    revision="rk35_13.0.0_master" /> -->
+
+  <!-- Vendor blobs -->
+  <!-- <project
+    name="<GIT_USERNAME>/android_vendor_<MANUFACTURER>_<DEVICE_CODENAME>"
+    path="vendor/<MANUFACTURER>/<DEVICE_CODENAME>"
+    revision="lineage-<VERSION>" /> -->
+
+  <!-- Kernel source -->
+  <project path="kernel/hardkernel/odroidm1s" name="linux" remote="github_dpw13" />
+  <project path="kernel/hardkernel/odroidm2" name="linux" remote="github_dpw13" />
+
+  <!-- U-Boot source -->
+  <!--
+  <remote name="uboot_upstream"
+          fetch="https://source.denx.de/u-boot/custodians/" />
+  <project path="hardware/rockchip/uboot" name="u-boot-rockchip" remote="uboot_upstream" revision="refs/tags/u-boot-rockchip-20250831" />
+
+  <remote name="linux_rk"
+          fetch="https://github.com/rockchip-linux/" />
+  <project path="hardware/rockchip/uboot-rk" name="u-boot" remote="linux_rk" revision="refs/heads/next-dev" />
+  -->
+  <project path="hardware/rockchip/rkbin" name="rk3568_rkbin" remote="hardkernel" revision="refs/heads/odroidm1-v2017.09" />
+  <project path="hardware/rockchip/uboot-hk" name="u-boot" remote="github_dpw13" revision="refs/heads/dwagner/odroidm2" />
+</manifest>

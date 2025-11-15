@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <project path="RKDocs/common" name="android_RKDocs_common" remote="rk" revision="refs/tags/android-13.0-mid-rkr6"/>
+  <project path="RKDocs/android" name="android_RKDocs_android" remote="rk" revision="refs/tags/android-13.0-mid-rkr6.1"/>
+  <project path="RKTools" name="android_RKTools" remote="rk" revision="refs/tags/android-13.0-mid-rkr6"/>
+  <project path="hardware/rockchip/helper" name="android_hardware_rockchip_helper" remote="rk" revision="refs/tags/android-13.0-mid-rkr6" />
+  <project path="hardware/rockchip/hwcomposer/drmhwc" name="android_hardware_rockchip_hwcomposer_drmhwc" remote="rk" revision="refs/tags/android-13.0-mid-rkr6" />
+  <project path="hardware/rockchip/hwcomposer/einkhwc" name="android_hardware_rockchip_hwcomposer_einkhwc" remote="rk" revision="refs/tags/android-13.0-mid-rkr6" />
+  <project path="hardware/rockchip/libgraphicpolicy" name="android_hardware_rockchip_libgraphicpolicy" remote="rk" revision="refs/tags/android-13.0-mid-rkr6" />
+  <project path="hardware/rockchip/libhwjpeg" name="android_hardware_rockchip_libhwjpeg" remote="rk" revision="refs/tags/android-13.0-mid-rkr6"/>
+  <project path="bootable/recovery/rkupdate" name="android_bootable_recovery_rkupdate" remote="rk" revision="refs/tags/android-13.0-mid-rkr6"/>
+  <project path="bootable/recovery/rkutility" name="android_bootable_recovery_rkutility" remote="rk" revision="refs/tags/android-13.0-mid-rkr6"/>
+  <!-- Q has iperf3 instead <project path="external/iperf" name="platform/external/iperf" remote="rk" revision="refs/tags/android-13.0-mid-rkr6"/> -->
+  <!--project path="external/rktoolbox" name="rk/rktoolbox" remote="rk" revision="refs/tags/android-13.0-mid-rkr6"/-->
+  <!--project path="frameworks/opt/net/pppoe" name="platform/frameworks/opt/net/pppoe" groups="pdk-fs" remote="rk" revision="refs/tags/android-13.0-mid-rkr6"/-->
+  <!--project path="external/usb_modeswitch" name="rk/platform/external/usb_modeswitch" remote="rk" revision="refs/tags/android-13.0-mid-rkr6"/-->
+  <project path="hardware/rockchip/wifi" name="android_hardware_rockchip_wifi" remote="rk" revision="refs/tags/android-13.0-mid-rkr6"/>
+  <project path="hardware/realtek" name="android_hardware_realtek" remote="rk" revision="refs/tags/android-13.0-mid-rkr6"/>
+  <project path="hardware/aic" name="android_hardware_aic" remote="rk" revision="refs/tags/android-13.0-mid-rkr6"/>
+  <project path="hardware/bes" name="android_hardware_bes" remote="rk" revision="refs/tags/android-13.0-mid-rkr6"/>
+  <project path="hardware/rockchip/hdmicec" name="android_hardware_rockchip_hdmicec" remote="rk" revision="refs/tags/android-13.0-mid-rkr6"/>
+  <!--project path="hardware/rockchip/libiep" name="rk/hardware/rk29/libiep" remote="rk" revision="refs/tags/android-13.0-mid-rkr6" /-->
+  <!--project path="hardware/rockchip/librga" name="rk/hardware/rk29/librga" remote="rk" revision="refs/tags/android-13.0-mid-rkr6" /-->
+  <!--project path="external/abc" name="rk/platform/external/abc" remote="rk" revision="refs/tags/android-13.0-mid-rkr6" /-->
+  <!--project path="hardware/rockchip/liblights" name="rk/hardware/rk29/liblights" remote="rk" revision="refs/tags/android-13.0-mid-rkr6"/-->
+  <project path="external/rk_tee_user" name="android_external_rk_tee_user" remote="rk" revision="refs/tags/android-13.0-mid-rkr6" />
+  <project path="rkst" name="android_rkst" remote="rk" revision="refs/tags/android-13.0-mid-rkr6"/>
+  <project path="vendor/rockchip/hardware" name="android_vendor_rockchip_hardware" remote="rk" revision="refs/tags/android-13.0-mid-rkr6"/>
+  <project path="vendor/rockchip/hardware/interfaces/rockit" name="android_vendor_rockchip_hardware_interfaces_rockit" remote="rk" revision="refs/tags/android-13.0-mid-rkr6"/>
+  <project path="vendor/rockchip/hardware/interfaces/codec2" name="android_vendor_rockchip_hardware_interfaces_codec2" remote="rk" revision="refs/tags/android-13.0-mid-rkr6"/>
+  <project path="vendor/rockchip/hardware/interfaces/rksoundsetting" name="android_vendor_rockchip_hardware_interfaces_rksoundsetting" remote="rk" revision="refs/tags/android-13.0-mid-rkr6"/>
+  <project path="vendor/rockchip/hardware/interfaces/outputmanager" name="android_vendor_rockchip_hardware_interfaces_outputmanager" remote="rk" revision="refs/tags/android-13.0-mid-rkr6"/>
+  <project path="vendor/rockchip/hardware/interfaces/neuralnetworks" name="android_vendor_rockchip_hardware_interfaces_neuralnetworks" remote="rk" revision="refs/tags/android-13.0-mid-rkr6"/>
+  <project path="vendor/rockchip/hardware/interfaces/tv" name="android_vendor_rockchip_hardware_interfaces_tv" remote="rk" revision="refs/tags/android-13.0-mid-rkr6"/>
+  <project path="vendor/widevine" name="android_vendor_widevine" remote="rk" revision="refs/tags/android-13.0-mid-rkr6"/>
+  <project path="hardware/rockchip/libhardware_rockchip" name="android_hardware_libhardware_rockchip" remote="rk" revision="refs/tags/android-13.0-mid-rkr6" />
+  <project path="hardware/rockchip/drmservice" name="android_hardware_rockchip_drmservice" remote="rk" revision="refs/tags/android-13.0-mid-rkr6" />
+  <project path="hardware/rockchip/thermal" name="android_hardware_rockchip_thermal" remote="rk" revision="refs/tags/android-13.0-mid-rkr6" />
+  <project path="hardware/rockchip/libgralloc/midgard" name="android_hardware_rockchip_libgralloc_midgard" remote="rk" revision="refs/tags/android-13.0-mid-rkr6" />
+  <project path="hardware/rockchip/libgralloc/bifrost" name="android_hardware_rockchip_libgralloc_bifrost" remote="rk" revision="refs/tags/android-13.0-mid-rkr6" />
+  <project path="hardware/rockchip/libgralloc/utgard" name="android_hardware_rockchip_libgralloc_utgard" remote="rk" revision="refs/tags/android-13.0-mid-rkr6" />
+  <project path="hardware/rockchip/optee" name="android_hardware_rockchip_optee" remote="rk" revision="refs/tags/android-13.0-mid-rkr6" />
+  <project path="hardware/rockchip/keymaster4" name="android_hardware_rockchip_keymaster4" remote="rk" revision="refs/tags/android-13.0-mid-rkr6" />
+  <project path="hardware/rockchip/gatekeeper" name="android_hardware_rockchip_gatekeeper" remote="rk" revision="refs/tags/android-13.0-mid-rkr6" />
+  <project path="hardware/rockchip/udc_set" name="android_hardware_rockchip_udc_set" remote="rk" revision="refs/tags/android-13.0-mid-rkr6" />
+  <project path="hardware/rockchip/usb" name="android_hardware_rockchip_usb" remote="rk" revision="refs/tags/android-13.0-mid-rkr6" />
+  <project path="hardware/rockchip/vibrator_aidl" name="android_hardware_rockchip_vibrator_aidl" remote="rk" revision="refs/tags/android-13.0-mid-rkr6" />
+  <project path="hardware/rockchip/librkvpu" name="android_hardware_rockchip_librkvpu" remote="rk" revision="refs/tags/android-13.0-mid-rkr6"/>
+  <!--project path="hardware/rockchip/omx_il" name="rk/hardware/rk29/omx_il" remote="rk" revision="refs/tags/android-13.0-mid-rkr6"/-->
+  <project path="hardware/rockchip/camera_vir" name="android_hardware_rockchip_camera_vir" remote="rk" revision="refs/tags/android-13.0-mid-rkr6"/>
+  <project path="hardware/rockchip/camera_engine_rkisp" name="android_hardware_rockchip_camera_engine_rkisp" remote="github_dpw13"/>
+  <project path="hardware/rockchip/sensor" name="android_hardware_rockchip_sensor" remote="rk" revision="refs/tags/android-13.0-mid-rkr6"/>
+  <project path="hardware/rockchip/libmemtrack" name="android_hardware_rockchip_libmemtrack" remote="rk" revision="refs/tags/android-13.0-mid-rkr6" />
+  <project path="hardware/rockchip/weaver" name="android_hardware_rockchip_weaver" remote="rk" revision="refs/tags/android-13.0-mid-rkr6" />
+  <project path="hardware/rockchip/fastbootd" name="android_hardware_rockchip_fastbootd" remote="rk" revision="refs/tags/android-13.0-mid-rkr6" />
+  <project path="hardware/rockchip/bootctrl" name="android_hardware_rockchip_bootctrl" remote="rk" revision="refs/tags/android-13.0-mid-rkr6" />
+  <project path="hardware/rockchip/power_aidl" name="android_hardware_rockchip_power_aidl" remote="rk" revision="refs/tags/android-13.0-mid-rkr6"/>
+  <project path="hardware/rockchip/hw_output" name="android_hardware_rockchip_hw_output" remote="rk" revision="refs/tags/android-13.0-mid-rkr6"/>
+  <project path="hardware/rockchip/tv_input" name="android_hardware_rockchip_tv_input" remote="rk" revision="refs/tags/android-13.0-mid-rkr6"/>
+
+  <project path="hardware/rockchip/rknn-toolkit2" name="android_hardware_rockchip_rknn-toolkit2" remote="rk" revision="refs/tags/android-13.0-mid-rkr6"/>
+  <project path="hardware/rockchip/rknpu2" name="android_hardware_rockchip_rknpu2" remote="rk" revision="refs/tags/android-13.0-mid-rkr6"/>
+  <project path="hardware/rockchip/libsvep" name="android_hardware_rockchip_libsvep" remote="rk" revision="refs/tags/android-13.0-mid-rkr6"/>
+  <project path="hardware/rockchip/libbaseparameter" name="android_hardware_rockchip_libbaseparameter" remote="rk" revision="refs/tags/android-13.0-mid-rkr6"/>
+  <project path="hardware/rockchip/libmpimmz" name="android_hardware_rockchip_libmpimmz" remote="rk" revision="refs/tags/android-13.0-mid-rkr6"/>
+  <project path="hardware/rockchip/librkcrypto" name="android_hardware_rockchip_librkcrypto" remote="rk" revision="refs/tags/android-13.0-mid-rkr6"/>
+  <project path="hardware/rockchip/libpq" name="android_hardware_rockchip_libpq" remote="rk" revision="refs/tags/android-13.0-mid-rkr6"/>
+  <project path="hardware/rockchip/libiep" name="android_hardware_rockchip_libiep" remote="rk" revision="refs/tags/android-13.0-mid-rkr6"/>
+  <project path="hardware/rockchip/hdcp2" name="android_hardware_rockchip_hdcp2" remote="rk" revision="refs/tags/android-13.0-mid-rkr6"/>
+  <project path="hardware/rockchip/libvendor_storage" name="android_hardware_rockchip_libvendor_storage" remote="rk" revision="refs/tags/android-13.0-mid-rkr6"/>
+</manifest>

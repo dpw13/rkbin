@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <project path="device/hardkernel/common" name="android_device_hardkernel_common" remote="github_dpw13" />
+  <project path="device/hardkernel/proprietary" name="android_device_hardkernel_proprietary" remote="odroid" />
+
+  <project path="device/hardkernel/rk356x" name="android_device_hardkernel_rk356x" remote="wmw" />
+  <project path="device/hardkernel/odroidm1s" name="android_device_hardkernel_odroidm1s" remote="wmw" />
+
+  <project path="device/hardkernel/rk3588" name="android_device_hardkernel_rk3588" remote="wmw" />
+  <project path="device/hardkernel/odroidm2" name="android_device_hardkernel_odroidm2" remote="wmw" />
+
+  <project path="external/camera_engine_rkaiq" name="android_external_camera_engine_rkaiq" remote="github_dpw13" />
+
+  <project path="hardware/rockchip/audio" name="android_hardware_rockchip_audio" remote="github_dpw13" />
+  <project path="hardware/rockchip/camera" name="android_hardware_rockchip_camera" remote="github_dpw13" />
+  <project path="hardware/rockchip/hwcomposer/drmhwc2" name="android_hardware_rockchip_hwcomposer_drmhwc2" remote="odroid" />
+  <project path="hardware/rockchip/librga" name="android_hardware_rockchip_librga" remote="odroid" />
+  <project path="hardware/rockchip/light_aidl" name="android_hardware_rockchip_light_aidl" remote="odroid" />
+  
+  <project path="vendor/hardkernel/external/can-utils" name="android_vendor_hardkernel_external_can_utils" remote="odroid" revision="refs/heads/master" />
+  <project path="vendor/hardkernel/framework/rtc" name="android_vendor_hardkernel_rtc" remote="odroid" revision="refs/heads/master" />
+  <project path="vendor/hardkernel/interfaces" name="android_vendor_hardkernel_interfaces" remote="odroid" />
+  <project path="vendor/rockchip/common" name="android_vendor_rockchip_common" remote="odroid" />
+</manifest>
