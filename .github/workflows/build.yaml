@@ -21,10 +21,15 @@ jobs:
           mkdir ${{ gitea.workspace }}/bin
           curl -o ${{ gitea.workspace }}/bin/repo https://storage.googleapis.com/git-repo-downloads/repo
           chmod +x ${{ gitea.workspace }}/bin/repo
+      - name: Install SSH keys
+        run: |
+          mkdir -p ~/.ssh
+          ssh-keyscan truenas.localdomain >> ~/.ssh/known_hosts
+          ssh-keyscan github.com >> ~/.ssh/known_hosts
       - name: Sync mirror
         working-directory: /mirror
         run: |
-          ${{ gitea.workspace }}/bin/repo sync -j16 --force-sync --no-clone-bundle
+          ${{ gitea.workspace }}/bin/repo sync -j16 --verbose --force-sync --no-clone-bundle
       - name: Initialize repo
         run: |
           ${{ gitea.workspace }}/bin/repo init -u https://github.com/LineageOS/android.git --reference /mirror -b lineage-22.2 -g default,-darwin,-muppets --git-lfs
@@ -34,5 +39,5 @@ jobs:
           path: .repo/local_manifests
       - name: Sync repo
         run: |
-          ${{ gitea.workspace }}/bin/repo sync -j16 --force-sync --no-clone-bundle
+          ${{ gitea.workspace }}/bin/repo sync --verbose -j16 --force-sync --no-clone-bundle
           ${{ gitea.workspace }}/bin/repo forall -v -c git lfs pull
