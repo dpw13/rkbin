@@ -61,6 +61,6 @@
           fetch="https://github.com/rockchip-linux/" />
   <project path="hardware/rockchip/uboot-rk" name="u-boot" remote="linux_rk" revision="refs/heads/next-dev" />
   -->
-  <project path="hardware/rockchip/rkbin" name="rk3568_rkbin" remote="hardkernel" revision="refs/heads/odroidm1-v2017.09" />
+  <project path="hardware/rockchip/rkbin" name="rkbin" remote="github_dpw13" revision="refs/heads/odroidm1-v2017.09" />
   <project path="hardware/rockchip/uboot" name="u-boot" remote="wmw" revision="refs/heads/dwagner/odroidm2" />
 </manifest>
