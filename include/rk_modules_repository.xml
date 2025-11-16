@@ -36,8 +36,8 @@
   <project path="hardware/rockchip/libhardware_rockchip" name="android_hardware_libhardware_rockchip" remote="rk" revision="refs/tags/android-13.0-mid-rkr6" />
   <project path="hardware/rockchip/drmservice" name="android_hardware_rockchip_drmservice" remote="rk" revision="refs/tags/android-13.0-mid-rkr6" />
   <project path="hardware/rockchip/thermal" name="android_hardware_rockchip_thermal" remote="rk" revision="refs/tags/android-13.0-mid-rkr6" />
-  <project path="hardware/rockchip/libgralloc/midgard" name="android_hardware_rockchip_libgralloc_midgard" remote="rk" revision="refs/tags/android-13.0-mid-rkr6" />
-  <project path="hardware/rockchip/libgralloc/bifrost" name="android_hardware_rockchip_libgralloc_bifrost" remote="rk" revision="refs/tags/android-13.0-mid-rkr6" />
+  <project path="hardware/rockchip/libgralloc/midgard" name="android_hardware_rockchip_libgralloc_midgard" remote="github_dpw13" />
+  <project path="hardware/rockchip/libgralloc/bifrost" name="android_hardware_rockchip_libgralloc_bifrost" remote="github_dpw13" />
   <project path="hardware/rockchip/libgralloc/utgard" name="android_hardware_rockchip_libgralloc_utgard" remote="rk" revision="refs/tags/android-13.0-mid-rkr6" />
   <project path="hardware/rockchip/optee" name="android_hardware_rockchip_optee" remote="rk" revision="refs/tags/android-13.0-mid-rkr6" />
   <project path="hardware/rockchip/keymaster4" name="android_hardware_rockchip_keymaster4" remote="rk" revision="refs/tags/android-13.0-mid-rkr6" />

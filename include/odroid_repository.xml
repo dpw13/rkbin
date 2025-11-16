@@ -13,12 +13,12 @@
 
   <project path="hardware/rockchip/audio" name="android_hardware_rockchip_audio" remote="github_dpw13" />
   <project path="hardware/rockchip/camera" name="android_hardware_rockchip_camera" remote="github_dpw13" />
-  <project path="hardware/rockchip/hwcomposer/drmhwc2" name="android_hardware_rockchip_hwcomposer_drmhwc2" remote="odroid" />
-  <project path="hardware/rockchip/librga" name="android_hardware_rockchip_librga" remote="odroid" />
+  <project path="hardware/rockchip/hwcomposer/drmhwc2" name="android_hardware_rockchip_hwcomposer_drmhwc2" remote="github_dpw13" />
+  <project path="hardware/rockchip/librga" name="android_hardware_rockchip_librga" remote="github_dpw13" />
   <project path="hardware/rockchip/light_aidl" name="android_hardware_rockchip_light_aidl" remote="odroid" />
   
   <project path="vendor/hardkernel/external/can-utils" name="android_vendor_hardkernel_external_can_utils" remote="odroid" revision="refs/heads/master" />
   <project path="vendor/hardkernel/framework/rtc" name="android_vendor_hardkernel_rtc" remote="odroid" revision="refs/heads/master" />
   <project path="vendor/hardkernel/interfaces" name="android_vendor_hardkernel_interfaces" remote="odroid" />
-  <project path="vendor/rockchip/common" name="android_vendor_rockchip_common" remote="odroid" />
+  <project path="vendor/rockchip/common" name="android_vendor_rockchip_common" remote="github_dpw13" />
 </manifest>
