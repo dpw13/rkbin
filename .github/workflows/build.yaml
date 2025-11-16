@@ -41,22 +41,21 @@ jobs:
         run: |
           mkdir ${{ gitea.workspace }}/build
           cd ${{ gitea.workspace }}/build
-          ${{ gitea.workspace }}/bin/repo init -u https://github.com/LineageOS/android.git --reference /mirror -b lineage-22.2 --partial-clone --clone-filter=blob:limit=10M -g default,-darwin,-muppets --git-lfs
+          ${{ gitea.workspace }}/bin/repo init -u https://github.com/LineageOS/android.git --reference /mirror --depth=1 -b lineage-22.2 --partial-clone --clone-filter=blob:limit=10M -g default,-darwin,-muppets,-x86,-mips,-exynos5 --git-lfs
       - name: Check out repository code
         uses: actions/checkout@v5
         with:
           path: ${{ gitea.workspace }}/build/.repo/local_manifests
       - name: Sync repo
-        working-directory: ${{ gitea.workspace }}/build
         run: |
+          cd ${{ gitea.workspace }}/build
           ${{ gitea.workspace }}/bin/repo sync --verbose -j16 --force-sync --no-clone-bundle
           ${{ gitea.workspace }}/bin/repo forall -v -c git lfs pull
       - name: Setup project
-        working-directory: ${{ gitea.workspace }}/build
         run: |
-          . ./build/envsetup.sh
-          brunch lineage_odroidm2_car-trunk_staging-userdebug
+          cd ${{ gitea.workspace }}/build
+          bash -c "source ${{ gitea.workspace }}/build/build/envsetup.sh && brunch lineage_odroidm2_car-trunk_staging-userdebug"
       - name: Build
-        working-directory: ${{ gitea.workspace }}/build
         run: |
-          mka bacon
+          cd ${{ gitea.workspace }}/build
+          bash -c "source ${{ gitea.workspace }}/build/build/envsetup.sh && mka bacon"
